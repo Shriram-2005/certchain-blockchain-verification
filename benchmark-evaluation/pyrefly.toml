@@ -1,0 +1,10 @@
+# Pyrefly configuration for benchmark-evaluation directory
+search-path = [
+    "../ai-service",
+    "..",
+    "."
+]
+
+[errors]
+missing-import = "none"
+

@@ -74,10 +74,17 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    // Block high fraud score
-    if (fraudScore && fraudScore > 70) {
+    // Block high fraud score (Reject threshold >= 60 or recommendation === "REJECT")
+    if (
+      (typeof fraudScore === "number" && fraudScore >= 60) ||
+      (body.recommendation && body.recommendation === "REJECT")
+    ) {
       return NextResponse.json(
-        { error: "Certificate blocked by AI fraud detection", fraudScore },
+        {
+          error: "Certificate blocked by AI fraud detection",
+          fraudScore,
+          recommendation: body.recommendation || "REJECT",
+        },
         { status: 422 }
       );
     }

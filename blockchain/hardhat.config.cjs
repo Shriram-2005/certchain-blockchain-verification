@@ -1,3 +1,10 @@
+const path = require("path");
+if (!process.env.LOCALAPPDATA || process.env.LOCALAPPDATA.includes(" ")) {
+  const localCache = path.resolve(__dirname, ".cache");
+  process.env.LOCALAPPDATA = localCache;
+  process.env.APPDATA = localCache;
+}
+
 require("@nomicfoundation/hardhat-toolbox");
 require("dotenv").config();
 

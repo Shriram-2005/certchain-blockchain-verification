@@ -1,0 +1,12 @@
+{
+  "name": "certchain-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CertChain - Blockchain Certificate Verification with AI Forensics",
+  "scripts": {
+    "dev": "npm --prefix certchain run dev",
+    "build": "npm --prefix certchain run build",
+    "start": "npm --prefix certchain run start",
+    "lint": "npm --prefix certchain run lint"
+  }
+}

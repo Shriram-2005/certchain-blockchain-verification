@@ -124,7 +124,7 @@ export default function IssueCertificatePage() {
 
   async function issueCertificate() {
     if (!aiResult) return;
-    if (aiResult.fraudScore > 70) return;
+    if (aiResult.fraudScore >= 60 || aiResult.recommendation === "REJECT") return;
     setIssuing(true);
     setError("");
 
@@ -138,6 +138,7 @@ export default function IssueCertificatePage() {
           ...form,
           certType: effectiveCertType,
           fraudScore: aiResult.fraudScore,
+          recommendation: aiResult.recommendation,
           uploadedDocBase64: uploadedDocBase64 || undefined,
         }),
       });
@@ -409,9 +410,9 @@ export default function IssueCertificatePage() {
               <div className="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
                 <div
                   className={`h-full transition-all duration-500 ${
-                    aiResult.fraudScore < 25
+                    aiResult.fraudScore < 15
                       ? "bg-emerald-500"
-                      : aiResult.fraudScore < 65
+                      : aiResult.fraudScore < 60
                       ? "bg-amber-500"
                       : "bg-red-500"
                   }`}
@@ -420,7 +421,7 @@ export default function IssueCertificatePage() {
               </div>
               <div className="flex justify-between text-[10px] text-slate-500 mt-2">
                 <span>0% Nominal Floor</span>
-                <span>Threshold: 70% Flagged</span>
+                <span>Threshold: 60% Flagged</span>
               </div>
             </div>
 
@@ -473,7 +474,7 @@ export default function IssueCertificatePage() {
               </button>
               <button
                 onClick={issueCertificate}
-                disabled={issuing || aiResult.fraudScore > 70}
+                disabled={issuing || aiResult.fraudScore >= 60 || aiResult.recommendation === "REJECT"}
                 className="w-2/3 bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 text-white font-medium py-3 rounded-xl transition-all shadow-md shadow-emerald-600/20 text-xs flex items-center justify-center gap-2"
               >
                 <Layers className="w-4 h-4" />

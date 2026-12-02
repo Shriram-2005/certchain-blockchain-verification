@@ -1,8 +1,19 @@
 import pytesseract
 from PIL import Image
 import io
+import os
 import re
 from difflib import SequenceMatcher
+
+# Auto-detect Tesseract binary path on Windows
+for possible_path in [
+    r"C:\Program Files\Tesseract-OCR\tesseract.exe",
+    r"C:\Program Files (x86)\Tesseract-OCR\tesseract.exe",
+    os.path.expanduser(r"~\AppData\Local\Programs\Tesseract-OCR\tesseract.exe"),
+]:
+    if os.path.exists(possible_path):
+        pytesseract.pytesseract.tesseract_cmd = possible_path
+        break
 
 def extract_text_from_image(image_bytes: bytes, cert_text: dict) -> dict:
     """
@@ -14,7 +25,10 @@ def extract_text_from_image(image_bytes: bytes, cert_text: dict) -> dict:
 
     # 1. Try PyMuPDF in case document is a PDF
     try:
-        import fitz  # PyMuPDF
+        try:
+            import pymupdf as fitz
+        except ImportError:
+            import fitz
         doc = fitz.open(stream=image_bytes, filetype="pdf")
         for page in doc:
             extracted_text += page.get_text() + " "

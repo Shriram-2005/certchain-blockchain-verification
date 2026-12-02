@@ -1,0 +1,301 @@
+dataset,folder,filename,category,ground_truth,ela_score,ocr_match_ratio,nlp_passed,fraud_score,recommendation,flags,latency_ms
+Shriram (Dataset 1),authentic,authentic_001.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,563.23
+Shriram (Dataset 1),authentic,authentic_002.pdf,Authentic Credential,0,5.65,0.95,False,12.8,APPROVE,degree_institution_mismatch,489.02
+Shriram (Dataset 1),authentic,authentic_003.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,366.93
+Shriram (Dataset 1),authentic,authentic_004.pdf,Authentic Credential,0,5.66,0.95,False,12.8,APPROVE,degree_institution_mismatch,378.01
+Shriram (Dataset 1),authentic,authentic_005.pdf,Authentic Credential,0,5.72,0.95,True,2.9,APPROVE,,366.13
+Shriram (Dataset 1),authentic,authentic_006.pdf,Authentic Credential,0,5.68,0.95,False,12.8,APPROVE,degree_institution_mismatch,393.49
+Shriram (Dataset 1),authentic,authentic_007.pdf,Authentic Credential,0,5.7,0.95,False,12.8,APPROVE,degree_institution_mismatch,388.55
+Shriram (Dataset 1),authentic,authentic_008.pdf,Authentic Credential,0,5.72,0.95,True,2.9,APPROVE,,384.13
+Shriram (Dataset 1),authentic,authentic_009.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,372.66
+Shriram (Dataset 1),authentic,authentic_010.pdf,Authentic Credential,0,5.67,0.95,False,12.8,APPROVE,degree_institution_mismatch,384.01
+Shriram (Dataset 1),authentic,authentic_011.pdf,Authentic Credential,0,5.72,0.95,True,2.9,APPROVE,,386.13
+Shriram (Dataset 1),authentic,authentic_012.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,376.37
+Shriram (Dataset 1),authentic,authentic_013.pdf,Authentic Credential,0,5.72,0.95,True,2.9,APPROVE,,424.7
+Shriram (Dataset 1),authentic,authentic_014.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,348.28
+Shriram (Dataset 1),authentic,authentic_015.pdf,Authentic Credential,0,5.65,0.95,False,12.8,APPROVE,degree_institution_mismatch,371.11
+Shriram (Dataset 1),authentic,authentic_016.pdf,Authentic Credential,0,5.66,0.95,False,12.8,APPROVE,degree_institution_mismatch,375.6
+Shriram (Dataset 1),authentic,authentic_017.pdf,Authentic Credential,0,5.75,0.95,True,2.9,APPROVE,,379.07
+Shriram (Dataset 1),authentic,authentic_018.pdf,Authentic Credential,0,5.71,0.95,True,2.9,APPROVE,,372.6
+Shriram (Dataset 1),authentic,authentic_019.pdf,Authentic Credential,0,5.71,0.95,True,2.9,APPROVE,,354.66
+Shriram (Dataset 1),authentic,authentic_020.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,396.71
+Shriram (Dataset 1),authentic,authentic_021.pdf,Authentic Credential,0,5.65,0.95,True,2.8,APPROVE,,369.21
+Shriram (Dataset 1),authentic,authentic_022.pdf,Authentic Credential,0,5.68,0.95,True,2.8,APPROVE,,374.11
+Shriram (Dataset 1),authentic,authentic_023.pdf,Authentic Credential,0,5.73,0.95,True,2.9,APPROVE,,370.77
+Shriram (Dataset 1),authentic,authentic_024.pdf,Authentic Credential,0,5.67,0.95,True,2.8,APPROVE,,353.14
+Shriram (Dataset 1),authentic,authentic_025.pdf,Authentic Credential,0,5.68,0.95,True,2.8,APPROVE,,388.16
+Shriram (Dataset 1),authentic,authentic_026.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,379.64
+Shriram (Dataset 1),authentic,authentic_027.pdf,Authentic Credential,0,5.73,0.95,True,2.9,APPROVE,,381.47
+Shriram (Dataset 1),authentic,authentic_028.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,363.65
+Shriram (Dataset 1),authentic,authentic_029.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,372.47
+Shriram (Dataset 1),authentic,authentic_030.pdf,Authentic Credential,0,5.67,0.95,True,2.8,APPROVE,,378.83
+Shriram (Dataset 1),authentic,authentic_031.pdf,Authentic Credential,0,5.71,0.95,True,2.9,APPROVE,,385.46
+Shriram (Dataset 1),authentic,authentic_032.pdf,Authentic Credential,0,5.67,0.95,True,2.8,APPROVE,,371.42
+Shriram (Dataset 1),authentic,authentic_033.pdf,Authentic Credential,0,5.7,0.95,True,2.9,APPROVE,,376.07
+Shriram (Dataset 1),authentic,authentic_034.pdf,Authentic Credential,0,5.7,0.95,True,2.9,APPROVE,,375.45
+Shriram (Dataset 1),authentic,authentic_035.pdf,Authentic Credential,0,5.75,0.95,True,2.9,APPROVE,,379.03
+Shriram (Dataset 1),authentic,authentic_036.pdf,Authentic Credential,0,5.62,0.95,True,2.8,APPROVE,,390.32
+Shriram (Dataset 1),authentic,authentic_037.pdf,Authentic Credential,0,5.78,0.95,True,2.9,APPROVE,,381.69
+Shriram (Dataset 1),authentic,authentic_038.pdf,Authentic Credential,0,5.67,0.95,False,12.8,APPROVE,degree_institution_mismatch,369.68
+Shriram (Dataset 1),authentic,authentic_039.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,373.04
+Shriram (Dataset 1),authentic,authentic_040.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,385.6
+Shriram (Dataset 1),authentic,authentic_041.pdf,Authentic Credential,0,5.71,0.95,False,12.9,APPROVE,degree_institution_mismatch,392.19
+Shriram (Dataset 1),authentic,authentic_042.pdf,Authentic Credential,0,5.68,0.95,False,12.8,APPROVE,degree_institution_mismatch,367.41
+Shriram (Dataset 1),authentic,authentic_043.pdf,Authentic Credential,0,5.66,0.95,False,12.8,APPROVE,degree_institution_mismatch,377.68
+Shriram (Dataset 1),authentic,authentic_044.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,383.33
+Shriram (Dataset 1),authentic,authentic_045.pdf,Authentic Credential,0,5.69,0.95,False,12.8,APPROVE,degree_institution_mismatch,392.67
+Shriram (Dataset 1),authentic,authentic_046.pdf,Authentic Credential,0,5.68,0.95,False,12.8,APPROVE,degree_institution_mismatch,423.09
+Shriram (Dataset 1),authentic,authentic_047.pdf,Authentic Credential,0,5.67,0.95,False,12.8,APPROVE,degree_institution_mismatch,374.87
+Shriram (Dataset 1),authentic,authentic_048.pdf,Authentic Credential,0,5.73,0.95,False,12.9,APPROVE,degree_institution_mismatch,380.08
+Shriram (Dataset 1),authentic,authentic_049.pdf,Authentic Credential,0,5.7,0.95,True,2.9,APPROVE,,382.02
+Shriram (Dataset 1),authentic,authentic_050.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,394.49
+Shriram (Dataset 1),forged,forged_grade_discordance_001.pdf,Grade Discordance,1,5.66,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,371.59
+Shriram (Dataset 1),forged,forged_grade_discordance_002.pdf,Grade Discordance,1,5.68,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,367.0
+Shriram (Dataset 1),forged,forged_grade_discordance_003.pdf,Grade Discordance,1,5.66,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,379.82
+Shriram (Dataset 1),forged,forged_grade_discordance_004.pdf,Grade Discordance,1,5.67,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,384.46
+Shriram (Dataset 1),forged,forged_grade_discordance_005.pdf,Grade Discordance,1,5.68,0.475,True,82.8,REJECT,ocr_text_mismatch;grade_mismatch_in_document,388.64
+Shriram (Dataset 1),forged,forged_grade_discordance_006.pdf,Grade Discordance,1,5.69,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,372.74
+Shriram (Dataset 1),forged,forged_grade_discordance_007.pdf,Grade Discordance,1,5.64,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,371.06
+Shriram (Dataset 1),forged,forged_grade_discordance_008.pdf,Grade Discordance,1,5.69,0.475,True,82.8,REJECT,ocr_text_mismatch;grade_mismatch_in_document,390.39
+Shriram (Dataset 1),forged,forged_grade_discordance_009.pdf,Grade Discordance,1,5.65,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,387.43
+Shriram (Dataset 1),forged,forged_grade_discordance_010.pdf,Grade Discordance,1,5.68,0.475,True,82.8,REJECT,ocr_text_mismatch;grade_mismatch_in_document,384.47
+Shriram (Dataset 1),forged,forged_grade_discordance_011.pdf,Grade Discordance,1,5.7,0.475,True,82.8,REJECT,ocr_text_mismatch;grade_mismatch_in_document,372.54
+Shriram (Dataset 1),forged,forged_grade_discordance_012.pdf,Grade Discordance,1,5.68,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,381.14
+Shriram (Dataset 1),forged,forged_grade_discordance_013.pdf,Grade Discordance,1,5.74,0.475,True,82.9,REJECT,ocr_text_mismatch;grade_mismatch_in_document,389.33
+Shriram (Dataset 1),forged,forged_grade_discordance_014.pdf,Grade Discordance,1,5.69,0.475,True,82.8,REJECT,ocr_text_mismatch;grade_mismatch_in_document,379.72
+Shriram (Dataset 1),forged,forged_grade_discordance_015.pdf,Grade Discordance,1,5.72,0.475,True,82.9,REJECT,ocr_text_mismatch;grade_mismatch_in_document,367.51
+Shriram (Dataset 1),forged,forged_raster_splice_001.jpg,Raster Image Splice,1,52.98,0.95,False,75.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;degree_institution_mismatch,309.29
+Shriram (Dataset 1),forged,forged_raster_splice_002.jpg,Raster Image Splice,1,53.0,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,322.93
+Shriram (Dataset 1),forged,forged_raster_splice_003.jpg,Raster Image Splice,1,52.95,0.95,False,75.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;degree_institution_mismatch,330.72
+Shriram (Dataset 1),forged,forged_raster_splice_004.jpg,Raster Image Splice,1,53.11,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,341.13
+Shriram (Dataset 1),forged,forged_raster_splice_005.jpg,Raster Image Splice,1,52.96,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,296.6
+Shriram (Dataset 1),forged,forged_raster_splice_006.jpg,Raster Image Splice,1,52.92,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,330.89
+Shriram (Dataset 1),forged,forged_raster_splice_007.jpg,Raster Image Splice,1,52.98,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,328.33
+Shriram (Dataset 1),forged,forged_raster_splice_008.jpg,Raster Image Splice,1,52.98,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,315.1
+Shriram (Dataset 1),forged,forged_raster_splice_009.jpg,Raster Image Splice,1,53.1,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,338.5
+Shriram (Dataset 1),forged,forged_raster_splice_010.jpg,Raster Image Splice,1,53.1,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,333.74
+Shriram (Dataset 1),forged,forged_raster_splice_011.jpg,Raster Image Splice,1,53.16,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,345.12
+Shriram (Dataset 1),forged,forged_raster_splice_012.jpg,Raster Image Splice,1,53.04,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,365.68
+Shriram (Dataset 1),forged,forged_raster_splice_013.jpg,Raster Image Splice,1,52.96,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,343.18
+Shriram (Dataset 1),forged,forged_raster_splice_014.jpg,Raster Image Splice,1,53.06,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,309.99
+Shriram (Dataset 1),forged,forged_raster_splice_015.jpg,Raster Image Splice,1,52.96,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,301.6
+Shriram (Dataset 1),forged,forged_fictitious_inst_001.pdf,Fictitious Institution,1,5.68,0.95,False,17.8,REVIEW,institution_not_recognized,383.28
+Shriram (Dataset 1),forged,forged_fictitious_inst_002.pdf,Fictitious Institution,1,5.69,0.95,False,17.8,REVIEW,institution_not_recognized,369.89
+Shriram (Dataset 1),forged,forged_fictitious_inst_003.pdf,Fictitious Institution,1,5.71,0.95,False,17.9,REVIEW,institution_not_recognized,388.56
+Shriram (Dataset 1),forged,forged_fictitious_inst_004.pdf,Fictitious Institution,1,5.75,0.95,False,17.9,REVIEW,institution_not_recognized,385.43
+Shriram (Dataset 1),forged,forged_fictitious_inst_005.pdf,Fictitious Institution,1,5.78,0.95,False,17.9,REVIEW,institution_not_recognized,389.61
+Shriram (Dataset 1),forged,forged_fictitious_inst_006.pdf,Fictitious Institution,1,5.75,0.95,False,17.9,REVIEW,institution_not_recognized,378.57
+Shriram (Dataset 1),forged,forged_fictitious_inst_007.pdf,Fictitious Institution,1,5.71,0.95,False,17.9,REVIEW,institution_not_recognized,373.95
+Shriram (Dataset 1),forged,forged_fictitious_inst_008.pdf,Fictitious Institution,1,5.74,0.95,False,17.9,REVIEW,institution_not_recognized,384.09
+Shriram (Dataset 1),forged,forged_fictitious_inst_009.pdf,Fictitious Institution,1,5.69,0.95,False,17.8,REVIEW,institution_not_recognized,400.69
+Shriram (Dataset 1),forged,forged_fictitious_inst_010.pdf,Fictitious Institution,1,5.75,0.95,False,17.9,REVIEW,institution_not_recognized,387.25
+Shriram (Dataset 1),forged,forged_compound_001.jpg,Compound Forgery,1,52.94,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,298.68
+Shriram (Dataset 1),forged,forged_compound_002.jpg,Compound Forgery,1,53.0,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,272.74
+Shriram (Dataset 1),forged,forged_compound_003.jpg,Compound Forgery,1,53.0,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,328.66
+Shriram (Dataset 1),forged,forged_compound_004.jpg,Compound Forgery,1,53.04,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,357.33
+Shriram (Dataset 1),forged,forged_compound_005.jpg,Compound Forgery,1,52.89,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,311.35
+Shriram (Dataset 1),forged,forged_compound_006.jpg,Compound Forgery,1,52.98,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,320.52
+Shriram (Dataset 1),forged,forged_compound_007.jpg,Compound Forgery,1,52.98,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,354.4
+Shriram (Dataset 1),forged,forged_compound_008.jpg,Compound Forgery,1,53.01,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,334.27
+Shriram (Dataset 1),forged,forged_compound_009.jpg,Compound Forgery,1,52.99,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,317.2
+Shriram (Dataset 1),forged,forged_compound_010.jpg,Compound Forgery,1,52.92,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,332.72
+Sharun (Dataset 2),genuine,GEN-ACD-001.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,379.57
+Sharun (Dataset 2),genuine,GEN-ACD-002.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,369.33
+Sharun (Dataset 2),genuine,GEN-ACD-003.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,388.81
+Sharun (Dataset 2),genuine,GEN-ACD-004.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,385.63
+Sharun (Dataset 2),genuine,GEN-ACD-005.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,384.27
+Sharun (Dataset 2),genuine,GEN-ACD-006.pdf,Sharun Genuine Transcript,0,2.22,0.95,True,1.1,APPROVE,,377.94
+Sharun (Dataset 2),genuine,GEN-ACD-007.pdf,Sharun Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,374.74
+Sharun (Dataset 2),genuine,GEN-ACD-008.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,386.02
+Sharun (Dataset 2),genuine,GEN-ACD-009.pdf,Sharun Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,379.16
+Sharun (Dataset 2),genuine,GEN-ACD-010.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,380.71
+Sharun (Dataset 2),genuine,GEN-ACD-011.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,363.6
+Sharun (Dataset 2),genuine,GEN-ACD-012.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,381.25
+Sharun (Dataset 2),genuine,GEN-ACD-013.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,377.0
+Sharun (Dataset 2),genuine,GEN-ACD-014.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,387.04
+Sharun (Dataset 2),genuine,GEN-ACD-015.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,376.32
+Sharun (Dataset 2),genuine,GEN-ACD-016.pdf,Sharun Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,370.15
+Sharun (Dataset 2),genuine,GEN-ACD-017.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,395.21
+Sharun (Dataset 2),genuine,GEN-ACD-018.pdf,Sharun Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,408.67
+Sharun (Dataset 2),genuine,GEN-ACD-019.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,379.35
+Sharun (Dataset 2),genuine,GEN-ACD-020.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,374.58
+Sharun (Dataset 2),genuine,GEN-ACD-021.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,405.02
+Sharun (Dataset 2),genuine,GEN-ACD-022.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,375.15
+Sharun (Dataset 2),genuine,GEN-ACD-023.pdf,Sharun Genuine Transcript,0,2.22,0.95,True,1.1,APPROVE,,389.89
+Sharun (Dataset 2),genuine,GEN-ACD-024.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,377.09
+Sharun (Dataset 2),genuine,GEN-ACD-025.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,363.73
+Sharun (Dataset 2),genuine,GEN-ACD-026.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,381.37
+Sharun (Dataset 2),genuine,GEN-ACD-027.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,392.77
+Sharun (Dataset 2),genuine,GEN-ACD-028.pdf,Sharun Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,387.03
+Sharun (Dataset 2),genuine,GEN-ACD-029.pdf,Sharun Genuine Transcript,0,2.36,0.95,True,1.2,APPROVE,,365.53
+Sharun (Dataset 2),genuine,GEN-ACD-030.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,381.08
+Sharun (Dataset 2),genuine,GEN-ACD-031.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,386.02
+Sharun (Dataset 2),genuine,GEN-ACD-032.pdf,Sharun Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,381.03
+Sharun (Dataset 2),genuine,GEN-ACD-033.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,372.95
+Sharun (Dataset 2),genuine,GEN-ACD-034.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,374.73
+Sharun (Dataset 2),genuine,GEN-ACD-035.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,393.32
+Sharun (Dataset 2),genuine,GEN-ACD-036.pdf,Sharun Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,404.29
+Sharun (Dataset 2),genuine,GEN-ACD-037.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,383.88
+Sharun (Dataset 2),genuine,GEN-ACD-038.pdf,Sharun Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,370.51
+Sharun (Dataset 2),genuine,GEN-ACD-039.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,380.39
+Sharun (Dataset 2),genuine,GEN-ACD-040.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,362.46
+Sharun (Dataset 2),genuine,GEN-ACD-041.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,381.23
+Sharun (Dataset 2),genuine,GEN-ACD-042.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,370.87
+Sharun (Dataset 2),genuine,GEN-ACD-043.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,370.54
+Sharun (Dataset 2),genuine,GEN-ACD-044.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,388.3
+Sharun (Dataset 2),genuine,GEN-ACD-045.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,378.52
+Sharun (Dataset 2),genuine,GEN-ACD-046.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,385.69
+Sharun (Dataset 2),genuine,GEN-ACD-047.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,367.8
+Sharun (Dataset 2),genuine,GEN-ACD-048.pdf,Sharun Genuine Transcript,0,2.22,0.95,True,1.1,APPROVE,,386.25
+Sharun (Dataset 2),genuine,GEN-ACD-049.pdf,Sharun Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,384.25
+Sharun (Dataset 2),genuine,GEN-ACD-050.pdf,Sharun Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,380.48
+Srihari (Dataset 3),genuine,GEN-ACD-051.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,381.37
+Srihari (Dataset 3),genuine,GEN-ACD-052.pdf,Srihari Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,364.13
+Srihari (Dataset 3),genuine,GEN-ACD-053.pdf,Srihari Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,386.59
+Srihari (Dataset 3),genuine,GEN-ACD-054.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,382.73
+Srihari (Dataset 3),genuine,GEN-ACD-055.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,393.59
+Srihari (Dataset 3),genuine,GEN-ACD-056.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,368.24
+Srihari (Dataset 3),genuine,GEN-ACD-057.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,382.21
+Srihari (Dataset 3),genuine,GEN-ACD-058.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,386.92
+Srihari (Dataset 3),genuine,GEN-ACD-059.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,393.57
+Srihari (Dataset 3),genuine,GEN-ACD-060.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,382.08
+Srihari (Dataset 3),genuine,GEN-ACD-061.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,374.73
+Srihari (Dataset 3),genuine,GEN-ACD-062.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,482.61
+Srihari (Dataset 3),genuine,GEN-ACD-063.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,483.86
+Srihari (Dataset 3),genuine,GEN-ACD-064.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,462.47
+Srihari (Dataset 3),genuine,GEN-ACD-065.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,401.56
+Srihari (Dataset 3),genuine,GEN-ACD-066.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,378.97
+Srihari (Dataset 3),genuine,GEN-ACD-067.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,377.92
+Srihari (Dataset 3),genuine,GEN-ACD-068.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,378.94
+Srihari (Dataset 3),genuine,GEN-ACD-069.pdf,Srihari Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,384.74
+Srihari (Dataset 3),genuine,GEN-ACD-070.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,460.42
+Srihari (Dataset 3),genuine,GEN-ACD-071.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,413.98
+Srihari (Dataset 3),genuine,GEN-ACD-072.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,404.41
+Srihari (Dataset 3),genuine,GEN-ACD-073.pdf,Srihari Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,424.89
+Srihari (Dataset 3),genuine,GEN-ACD-074.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,407.47
+Srihari (Dataset 3),genuine,GEN-ACD-075.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,414.72
+Srihari (Dataset 3),genuine,GEN-ACD-076.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,412.53
+Srihari (Dataset 3),genuine,GEN-ACD-077.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,404.11
+Srihari (Dataset 3),genuine,GEN-ACD-078.pdf,Srihari Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,508.1
+Srihari (Dataset 3),genuine,GEN-ACD-079.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,494.57
+Srihari (Dataset 3),genuine,GEN-ACD-080.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,413.5
+Srihari (Dataset 3),genuine,GEN-ACD-081.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,368.69
+Srihari (Dataset 3),genuine,GEN-ACD-082.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,378.96
+Srihari (Dataset 3),genuine,GEN-ACD-083.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,389.21
+Srihari (Dataset 3),genuine,GEN-ACD-084.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,398.81
+Srihari (Dataset 3),genuine,GEN-ACD-085.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,379.44
+Srihari (Dataset 3),genuine,GEN-ACD-086.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,384.77
+Srihari (Dataset 3),genuine,GEN-ACD-087.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,387.01
+Srihari (Dataset 3),genuine,GEN-ACD-088.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,376.72
+Srihari (Dataset 3),genuine,GEN-ACD-089.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,377.24
+Srihari (Dataset 3),genuine,GEN-ACD-090.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,387.13
+Srihari (Dataset 3),genuine,GEN-ACD-091.pdf,Srihari Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,408.5
+Srihari (Dataset 3),genuine,GEN-ACD-092.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,384.9
+Srihari (Dataset 3),genuine,GEN-ACD-093.pdf,Srihari Genuine Transcript,0,2.22,0.95,True,1.1,APPROVE,,502.53
+Srihari (Dataset 3),genuine,GEN-ACD-094.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,526.54
+Srihari (Dataset 3),genuine,GEN-ACD-095.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,417.03
+Srihari (Dataset 3),genuine,GEN-ACD-096.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,361.38
+Srihari (Dataset 3),genuine,GEN-ACD-097.pdf,Srihari Genuine Transcript,0,2.22,0.95,True,1.1,APPROVE,,372.89
+Srihari (Dataset 3),genuine,GEN-ACD-098.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,409.37
+Srihari (Dataset 3),genuine,GEN-ACD-099.pdf,Srihari Genuine Transcript,0,2.24,0.95,True,1.1,APPROVE,,381.41
+Srihari (Dataset 3),genuine,GEN-ACD-100.pdf,Srihari Genuine Transcript,0,2.23,0.95,True,1.1,APPROVE,,403.49
+Sharun (Dataset 2),fraud,FRA-ACD-001.pdf,Sharun Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,392.36
+Sharun (Dataset 2),fraud,FRA-ACD-002.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,383.21
+Sharun (Dataset 2),fraud,FRA-ACD-003.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,394.32
+Sharun (Dataset 2),fraud,FRA-ACD-004.pdf,Sharun Impossible CGPA (>10.0),1,2.24,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,395.15
+Sharun (Dataset 2),fraud,FRA-ACD-005.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,391.17
+Sharun (Dataset 2),fraud,FRA-ACD-006.pdf,Sharun Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,397.81
+Sharun (Dataset 2),fraud,FRA-ACD-007.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,395.98
+Sharun (Dataset 2),fraud,FRA-ACD-008.pdf,Sharun Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,502.6
+Sharun (Dataset 2),fraud,FRA-ACD-009.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,448.58
+Sharun (Dataset 2),fraud,FRA-ACD-010.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,409.22
+Sharun (Dataset 2),fraud,FRA-ACD-011.pdf,Sharun Altered CGPA,1,2.22,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,416.71
+Sharun (Dataset 2),fraud,FRA-ACD-012.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,403.55
+Sharun (Dataset 2),fraud,FRA-ACD-013.pdf,Sharun Altered CGPA,1,2.22,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,414.51
+Sharun (Dataset 2),fraud,FRA-ACD-014.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,408.81
+Sharun (Dataset 2),fraud,FRA-ACD-015.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,417.73
+Sharun (Dataset 2),fraud,FRA-ACD-016.pdf,Sharun Impossible CGPA (>10.0),1,2.24,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,409.81
+Sharun (Dataset 2),fraud,FRA-ACD-017.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,403.65
+Sharun (Dataset 2),fraud,FRA-ACD-018.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,399.89
+Sharun (Dataset 2),fraud,FRA-ACD-019.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,405.6
+Sharun (Dataset 2),fraud,FRA-ACD-020.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,412.81
+Sharun (Dataset 2),fraud,FRA-ACD-021.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,372.86
+Sharun (Dataset 2),fraud,FRA-ACD-022.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,377.2
+Sharun (Dataset 2),fraud,FRA-ACD-023.pdf,Sharun Impossible CGPA (>10.0),1,2.24,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,376.31
+Sharun (Dataset 2),fraud,FRA-ACD-024.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,371.47
+Sharun (Dataset 2),fraud,FRA-ACD-025.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,369.15
+Sharun (Dataset 2),fraud,FRA-ACD-026.pdf,Sharun Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,369.32
+Sharun (Dataset 2),fraud,FRA-ACD-027.pdf,Sharun Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,362.27
+Sharun (Dataset 2),fraud,FRA-ACD-028.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,394.8
+Sharun (Dataset 2),fraud,FRA-ACD-029.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,375.39
+Sharun (Dataset 2),fraud,FRA-ACD-030.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,413.77
+Sharun (Dataset 2),fraud,FRA-ACD-031.pdf,Sharun Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,372.62
+Sharun (Dataset 2),fraud,FRA-ACD-032.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,385.09
+Sharun (Dataset 2),fraud,FRA-ACD-033.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,378.07
+Sharun (Dataset 2),fraud,FRA-ACD-034.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,380.12
+Sharun (Dataset 2),fraud,FRA-ACD-035.pdf,Sharun Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,368.15
+Sharun (Dataset 2),fraud,FRA-ACD-036.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,366.36
+Sharun (Dataset 2),fraud,FRA-ACD-037.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,368.45
+Sharun (Dataset 2),fraud,FRA-ACD-038.pdf,Sharun Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,366.09
+Sharun (Dataset 2),fraud,FRA-ACD-039.pdf,Sharun Fake USN Identity,1,2.24,0.95,True,11.1,APPROVE,invalid_date_logic,366.52
+Sharun (Dataset 2),fraud,FRA-ACD-040.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,388.0
+Sharun (Dataset 2),fraud,FRA-ACD-041.pdf,Sharun Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,370.84
+Sharun (Dataset 2),fraud,FRA-ACD-042.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,364.74
+Sharun (Dataset 2),fraud,FRA-ACD-043.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,362.2
+Sharun (Dataset 2),fraud,FRA-ACD-044.pdf,Sharun Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,484.77
+Sharun (Dataset 2),fraud,FRA-ACD-045.pdf,Sharun Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,427.87
+Sharun (Dataset 2),fraud,FRA-ACD-046.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,392.34
+Sharun (Dataset 2),fraud,FRA-ACD-047.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,435.94
+Sharun (Dataset 2),fraud,FRA-ACD-048.pdf,Sharun Fake USN Identity,1,2.24,0.95,True,11.1,APPROVE,invalid_date_logic,398.29
+Sharun (Dataset 2),fraud,FRA-ACD-049.pdf,Sharun Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,437.27
+Sharun (Dataset 2),fraud,FRA-ACD-050.pdf,Sharun Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,515.11
+Srihari (Dataset 3),fraud,FRA-ACD-051.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,409.08
+Srihari (Dataset 3),fraud,FRA-ACD-052.pdf,Srihari Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,457.97
+Srihari (Dataset 3),fraud,FRA-ACD-053.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,462.33
+Srihari (Dataset 3),fraud,FRA-ACD-054.pdf,Srihari Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,398.59
+Srihari (Dataset 3),fraud,FRA-ACD-055.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,351.18
+Srihari (Dataset 3),fraud,FRA-ACD-056.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,364.18
+Srihari (Dataset 3),fraud,FRA-ACD-057.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,395.98
+Srihari (Dataset 3),fraud,FRA-ACD-058.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,376.87
+Srihari (Dataset 3),fraud,FRA-ACD-059.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,368.62
+Srihari (Dataset 3),fraud,FRA-ACD-060.pdf,Srihari Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,370.83
+Srihari (Dataset 3),fraud,FRA-ACD-061.pdf,Srihari Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,366.63
+Srihari (Dataset 3),fraud,FRA-ACD-062.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,365.51
+Srihari (Dataset 3),fraud,FRA-ACD-063.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,363.49
+Srihari (Dataset 3),fraud,FRA-ACD-064.pdf,Srihari Altered CGPA,1,2.22,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,361.25
+Srihari (Dataset 3),fraud,FRA-ACD-065.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,371.06
+Srihari (Dataset 3),fraud,FRA-ACD-066.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,376.41
+Srihari (Dataset 3),fraud,FRA-ACD-067.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,359.61
+Srihari (Dataset 3),fraud,FRA-ACD-068.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,459.63
+Srihari (Dataset 3),fraud,FRA-ACD-069.pdf,Srihari Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,508.03
+Srihari (Dataset 3),fraud,FRA-ACD-070.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,439.19
+Srihari (Dataset 3),fraud,FRA-ACD-071.pdf,Srihari Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,484.98
+Srihari (Dataset 3),fraud,FRA-ACD-072.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,347.7
+Srihari (Dataset 3),fraud,FRA-ACD-073.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,357.46
+Srihari (Dataset 3),fraud,FRA-ACD-074.pdf,Srihari Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,372.06
+Srihari (Dataset 3),fraud,FRA-ACD-075.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,378.54
+Srihari (Dataset 3),fraud,FRA-ACD-076.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,412.08
+Srihari (Dataset 3),fraud,FRA-ACD-077.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,375.87
+Srihari (Dataset 3),fraud,FRA-ACD-078.pdf,Srihari Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,377.94
+Srihari (Dataset 3),fraud,FRA-ACD-079.pdf,Srihari Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,398.09
+Srihari (Dataset 3),fraud,FRA-ACD-080.pdf,Srihari Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,386.05
+Srihari (Dataset 3),fraud,FRA-ACD-081.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,424.72
+Srihari (Dataset 3),fraud,FRA-ACD-082.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,492.52
+Srihari (Dataset 3),fraud,FRA-ACD-083.pdf,Srihari Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,421.13
+Srihari (Dataset 3),fraud,FRA-ACD-084.pdf,Srihari Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,576.27
+Srihari (Dataset 3),fraud,FRA-ACD-085.pdf,Srihari Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,479.1
+Srihari (Dataset 3),fraud,FRA-ACD-086.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,465.58
+Srihari (Dataset 3),fraud,FRA-ACD-087.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,451.34
+Srihari (Dataset 3),fraud,FRA-ACD-088.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,466.61
+Srihari (Dataset 3),fraud,FRA-ACD-089.pdf,Srihari Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,477.1
+Srihari (Dataset 3),fraud,FRA-ACD-090.pdf,Srihari Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,438.2
+Srihari (Dataset 3),fraud,FRA-ACD-091.pdf,Srihari Impossible CGPA (>10.0),1,2.23,0.427,True,91.1,REJECT,invalid_date_logic;ocr_text_mismatch;grade_mismatch_in_document,463.5
+Srihari (Dataset 3),fraud,FRA-ACD-092.pdf,Srihari Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,487.77
+Srihari (Dataset 3),fraud,FRA-ACD-093.pdf,Srihari Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,457.93
+Srihari (Dataset 3),fraud,FRA-ACD-094.pdf,Srihari Altered CGPA,1,2.24,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,435.39
+Srihari (Dataset 3),fraud,FRA-ACD-095.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,469.72
+Srihari (Dataset 3),fraud,FRA-ACD-096.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,368.17
+Srihari (Dataset 3),fraud,FRA-ACD-097.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,362.13
+Srihari (Dataset 3),fraud,FRA-ACD-098.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,362.91
+Srihari (Dataset 3),fraud,FRA-ACD-099.pdf,Srihari Fake USN Identity,1,2.23,0.95,True,11.1,APPROVE,invalid_date_logic,350.75
+Srihari (Dataset 3),fraud,FRA-ACD-100.pdf,Srihari Altered CGPA,1,2.23,0.427,True,81.1,REJECT,ocr_text_mismatch;grade_mismatch_in_document,360.39

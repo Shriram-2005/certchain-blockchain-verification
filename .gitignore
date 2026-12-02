@@ -8,6 +8,7 @@ build/
 coverage/
 artifacts/
 cache/
+.cache/
 typechain-types/
 
 # Python
@@ -21,3 +22,6 @@ docs/
 conference_paper.tex
 test_certificate.py
 .vscode/
+clean_marksheet.pdf
+modified_marksheet.pdf
+tampered_marksheet.jpg

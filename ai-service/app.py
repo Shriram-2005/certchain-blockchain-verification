@@ -29,48 +29,56 @@ def compute_fraud_score(ocr_result: dict, ela_score: float, nlp_result: dict) ->
       - ELA (image tampering):    0-70 points
       - NLP (inconsistencies):    0-20 points  
       - OCR mismatch:             0-10 points
+      - Grade Mismatch:           +55 points (Direct Forgery Attempt)
     """
     score = 0.0
     flags = []
 
     # ELA contribution (max 70 points)
-    ela_contribution = min(ela_score * 0.70, 70.0)
-    score += ela_contribution
-    if ela_score > 15:
-        flags.append("ela_high_variance")
-    if ela_score > 30:
+    if ela_score > 40:
+        score += 65.0
         flags.append("ela_severe_manipulation")
+        flags.append("ela_localized_splice_detected")
+    elif ela_score > 20:
+        score += 40.0
+        flags.append("ela_high_variance")
+        flags.append("ela_potential_tampering")
+    elif ela_score > 10:
+        score += ela_score * 1.5
+        flags.append("ela_minor_variance")
+    else:
+        score += ela_score * 0.5
 
     # NLP contribution (max 20 points)
     if not nlp_result.get("institution_known"):
-        score += 10
+        score += 15
         flags.append("institution_not_recognized")
     if not nlp_result.get("dates_valid"):
-        score += 5
+        score += 10
         flags.append("invalid_date_logic")
     if not nlp_result.get("degree_institution_match"):
-        score += 5
+        score += 10
         flags.append("degree_institution_mismatch")
 
-    # OCR mismatch contribution (max 10 points)
+    # OCR mismatch contribution
     ocr_match = ocr_result.get("match_ratio", 1.0)
-    if ocr_match < 0.7:
-        score += 10
+    if ocr_match < 0.6:
+        score += 25
         flags.append("ocr_text_mismatch")
-    elif ocr_match < 0.85:
-        score += 5
+    elif ocr_match < 0.8:
+        score += 15
         flags.append("ocr_partial_mismatch")
 
-    # Numeric grade / CGPA alteration check
+    # Numeric grade / CGPA alteration check (high severity)
     if ocr_result.get("grade_mismatch"):
-        score += 25.0
+        score += 55.0
         flags.append("grade_mismatch_in_document")
 
     score = round(min(score, 100.0), 1)
 
-    if score < 30:
+    if score < 15:
         recommendation = "APPROVE"
-    elif score < 70:
+    elif score < 60:
         recommendation = "REVIEW"
     else:
         recommendation = "REJECT"

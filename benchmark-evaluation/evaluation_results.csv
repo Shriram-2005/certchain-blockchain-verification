@@ -1,0 +1,101 @@
+filename,category,ground_truth,ela_score,ocr_match_ratio,nlp_passed,fraud_score,recommendation,flags,latency_ms
+authentic_001.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,1296.41
+authentic_002.pdf,Authentic Credential,0,5.65,0.95,False,12.8,APPROVE,degree_institution_mismatch,676.08
+authentic_003.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,789.58
+authentic_004.pdf,Authentic Credential,0,5.66,0.95,False,12.8,APPROVE,degree_institution_mismatch,582.55
+authentic_005.pdf,Authentic Credential,0,5.72,0.95,True,2.9,APPROVE,,580.21
+authentic_006.pdf,Authentic Credential,0,5.68,0.95,False,12.8,APPROVE,degree_institution_mismatch,657.01
+authentic_007.pdf,Authentic Credential,0,5.7,0.95,False,12.8,APPROVE,degree_institution_mismatch,634.67
+authentic_008.pdf,Authentic Credential,0,5.72,0.95,True,2.9,APPROVE,,587.5
+authentic_009.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,659.06
+authentic_010.pdf,Authentic Credential,0,5.67,0.95,False,12.8,APPROVE,degree_institution_mismatch,585.51
+authentic_011.pdf,Authentic Credential,0,5.72,0.95,True,2.9,APPROVE,,487.78
+authentic_012.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,466.57
+authentic_013.pdf,Authentic Credential,0,5.72,0.95,True,2.9,APPROVE,,458.76
+authentic_014.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,526.87
+authentic_015.pdf,Authentic Credential,0,5.65,0.95,False,12.8,APPROVE,degree_institution_mismatch,516.72
+authentic_016.pdf,Authentic Credential,0,5.66,0.95,False,12.8,APPROVE,degree_institution_mismatch,511.38
+authentic_017.pdf,Authentic Credential,0,5.75,0.95,True,2.9,APPROVE,,469.71
+authentic_018.pdf,Authentic Credential,0,5.71,0.95,True,2.9,APPROVE,,518.53
+authentic_019.pdf,Authentic Credential,0,5.71,0.95,True,2.9,APPROVE,,519.58
+authentic_020.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,486.4
+authentic_021.pdf,Authentic Credential,0,5.65,0.95,True,2.8,APPROVE,,438.59
+authentic_022.pdf,Authentic Credential,0,5.68,0.95,True,2.8,APPROVE,,460.74
+authentic_023.pdf,Authentic Credential,0,5.73,0.95,True,2.9,APPROVE,,535.33
+authentic_024.pdf,Authentic Credential,0,5.67,0.95,True,2.8,APPROVE,,473.23
+authentic_025.pdf,Authentic Credential,0,5.68,0.95,True,2.8,APPROVE,,427.19
+authentic_026.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,464.56
+authentic_027.pdf,Authentic Credential,0,5.73,0.95,True,2.9,APPROVE,,566.29
+authentic_028.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,448.14
+authentic_029.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,588.25
+authentic_030.pdf,Authentic Credential,0,5.67,0.95,True,2.8,APPROVE,,671.9
+authentic_031.pdf,Authentic Credential,0,5.71,0.95,True,2.9,APPROVE,,687.62
+authentic_032.pdf,Authentic Credential,0,5.67,0.95,True,2.8,APPROVE,,587.03
+authentic_033.pdf,Authentic Credential,0,5.7,0.95,True,2.9,APPROVE,,665.31
+authentic_034.pdf,Authentic Credential,0,5.7,0.95,True,2.9,APPROVE,,685.55
+authentic_035.pdf,Authentic Credential,0,5.75,0.95,True,2.9,APPROVE,,688.34
+authentic_036.pdf,Authentic Credential,0,5.62,0.95,True,2.8,APPROVE,,648.18
+authentic_037.pdf,Authentic Credential,0,5.78,0.95,True,2.9,APPROVE,,830.03
+authentic_038.pdf,Authentic Credential,0,5.67,0.95,False,12.8,APPROVE,degree_institution_mismatch,708.03
+authentic_039.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,713.57
+authentic_040.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,637.37
+authentic_041.pdf,Authentic Credential,0,5.71,0.95,False,12.9,APPROVE,degree_institution_mismatch,580.51
+authentic_042.pdf,Authentic Credential,0,5.68,0.95,False,12.8,APPROVE,degree_institution_mismatch,537.18
+authentic_043.pdf,Authentic Credential,0,5.66,0.95,False,12.8,APPROVE,degree_institution_mismatch,565.19
+authentic_044.pdf,Authentic Credential,0,5.64,0.95,False,12.8,APPROVE,degree_institution_mismatch,580.41
+authentic_045.pdf,Authentic Credential,0,5.69,0.95,False,12.8,APPROVE,degree_institution_mismatch,679.32
+authentic_046.pdf,Authentic Credential,0,5.68,0.95,False,12.8,APPROVE,degree_institution_mismatch,521.63
+authentic_047.pdf,Authentic Credential,0,5.67,0.95,False,12.8,APPROVE,degree_institution_mismatch,380.44
+authentic_048.pdf,Authentic Credential,0,5.73,0.95,False,12.9,APPROVE,degree_institution_mismatch,349.69
+authentic_049.pdf,Authentic Credential,0,5.7,0.95,True,2.9,APPROVE,,385.96
+authentic_050.pdf,Authentic Credential,0,5.69,0.95,True,2.8,APPROVE,,412.39
+forged_grade_discordance_001.pdf,Grade Discordance,1,5.66,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,465.35
+forged_grade_discordance_002.pdf,Grade Discordance,1,5.68,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,354.66
+forged_grade_discordance_003.pdf,Grade Discordance,1,5.66,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,401.35
+forged_grade_discordance_004.pdf,Grade Discordance,1,5.67,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,390.65
+forged_grade_discordance_005.pdf,Grade Discordance,1,5.68,0.475,True,82.8,REJECT,ocr_text_mismatch;grade_mismatch_in_document,413.12
+forged_grade_discordance_006.pdf,Grade Discordance,1,5.69,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,591.78
+forged_grade_discordance_007.pdf,Grade Discordance,1,5.64,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,535.59
+forged_grade_discordance_008.pdf,Grade Discordance,1,5.69,0.475,True,82.8,REJECT,ocr_text_mismatch;grade_mismatch_in_document,605.18
+forged_grade_discordance_009.pdf,Grade Discordance,1,5.65,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,456.12
+forged_grade_discordance_010.pdf,Grade Discordance,1,5.68,0.475,True,82.8,REJECT,ocr_text_mismatch;grade_mismatch_in_document,434.37
+forged_grade_discordance_011.pdf,Grade Discordance,1,5.7,0.475,True,82.8,REJECT,ocr_text_mismatch;grade_mismatch_in_document,331.5
+forged_grade_discordance_012.pdf,Grade Discordance,1,5.68,0.475,False,92.8,REJECT,degree_institution_mismatch;ocr_text_mismatch;grade_mismatch_in_document,373.62
+forged_grade_discordance_013.pdf,Grade Discordance,1,5.74,0.475,True,82.9,REJECT,ocr_text_mismatch;grade_mismatch_in_document,408.08
+forged_grade_discordance_014.pdf,Grade Discordance,1,5.69,0.475,True,82.8,REJECT,ocr_text_mismatch;grade_mismatch_in_document,383.96
+forged_grade_discordance_015.pdf,Grade Discordance,1,5.72,0.475,True,82.9,REJECT,ocr_text_mismatch;grade_mismatch_in_document,523.63
+forged_raster_splice_001.jpg,Raster Image Splice,1,52.98,0.95,False,75.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;degree_institution_mismatch,323.87
+forged_raster_splice_002.jpg,Raster Image Splice,1,53.0,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,450.64
+forged_raster_splice_003.jpg,Raster Image Splice,1,52.95,0.95,False,75.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;degree_institution_mismatch,358.23
+forged_raster_splice_004.jpg,Raster Image Splice,1,53.11,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,392.86
+forged_raster_splice_005.jpg,Raster Image Splice,1,52.96,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,276.16
+forged_raster_splice_006.jpg,Raster Image Splice,1,52.92,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,280.16
+forged_raster_splice_007.jpg,Raster Image Splice,1,52.98,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,319.26
+forged_raster_splice_008.jpg,Raster Image Splice,1,52.98,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,311.18
+forged_raster_splice_009.jpg,Raster Image Splice,1,53.1,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,312.92
+forged_raster_splice_010.jpg,Raster Image Splice,1,53.1,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,298.71
+forged_raster_splice_011.jpg,Raster Image Splice,1,53.16,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,329.59
+forged_raster_splice_012.jpg,Raster Image Splice,1,53.04,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,292.35
+forged_raster_splice_013.jpg,Raster Image Splice,1,52.96,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,301.42
+forged_raster_splice_014.jpg,Raster Image Splice,1,53.06,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,404.94
+forged_raster_splice_015.jpg,Raster Image Splice,1,52.96,0.95,True,65.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected,302.85
+forged_fictitious_inst_001.pdf,Fictitious Institution,1,5.68,0.95,False,17.8,REVIEW,institution_not_recognized,399.81
+forged_fictitious_inst_002.pdf,Fictitious Institution,1,5.69,0.95,False,17.8,REVIEW,institution_not_recognized,477.3
+forged_fictitious_inst_003.pdf,Fictitious Institution,1,5.71,0.95,False,17.9,REVIEW,institution_not_recognized,514.87
+forged_fictitious_inst_004.pdf,Fictitious Institution,1,5.75,0.95,False,17.9,REVIEW,institution_not_recognized,503.75
+forged_fictitious_inst_005.pdf,Fictitious Institution,1,5.78,0.95,False,17.9,REVIEW,institution_not_recognized,595.3
+forged_fictitious_inst_006.pdf,Fictitious Institution,1,5.75,0.95,False,17.9,REVIEW,institution_not_recognized,775.28
+forged_fictitious_inst_007.pdf,Fictitious Institution,1,5.71,0.95,False,17.9,REVIEW,institution_not_recognized,749.55
+forged_fictitious_inst_008.pdf,Fictitious Institution,1,5.74,0.95,False,17.9,REVIEW,institution_not_recognized,472.77
+forged_fictitious_inst_009.pdf,Fictitious Institution,1,5.69,0.95,False,17.8,REVIEW,institution_not_recognized,434.81
+forged_fictitious_inst_010.pdf,Fictitious Institution,1,5.75,0.95,False,17.9,REVIEW,institution_not_recognized,456.52
+forged_compound_001.jpg,Compound Forgery,1,52.94,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,406.76
+forged_compound_002.jpg,Compound Forgery,1,53.0,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,323.59
+forged_compound_003.jpg,Compound Forgery,1,53.0,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,299.84
+forged_compound_004.jpg,Compound Forgery,1,53.04,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,322.16
+forged_compound_005.jpg,Compound Forgery,1,52.89,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,327.6
+forged_compound_006.jpg,Compound Forgery,1,52.98,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,329.1
+forged_compound_007.jpg,Compound Forgery,1,52.98,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,309.42
+forged_compound_008.jpg,Compound Forgery,1,53.01,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,331.45
+forged_compound_009.jpg,Compound Forgery,1,52.99,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,362.65
+forged_compound_010.jpg,Compound Forgery,1,52.92,0.95,False,80.0,REJECT,ela_severe_manipulation;ela_localized_splice_detected;institution_not_recognized,364.34

@@ -1,0 +1,10 @@
+[tool.pyrefly]
+search-path = [
+    "ai-service",
+    ".",
+    "benchmark-evaluation"
+]
+
+[tool.pyrefly.errors]
+missing-import = "none"
+

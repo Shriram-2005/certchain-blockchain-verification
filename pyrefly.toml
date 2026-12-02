@@ -1,0 +1,10 @@
+# Pyrefly configuration for CertChain workspace
+search-path = [
+    "ai-service",
+    ".",
+    "benchmark-evaluation"
+]
+
+[errors]
+missing-import = "none"
+

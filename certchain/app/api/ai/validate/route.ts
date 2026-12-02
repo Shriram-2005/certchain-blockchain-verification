@@ -13,7 +13,7 @@ export async function POST(req: NextRequest) {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body),
-        signal: AbortSignal.timeout(3000), // 3 second quick probe
+        signal: AbortSignal.timeout(15000), // 15 second timeout for deep neural & ELA scanning
       });
 
       if (response.ok) {
@@ -95,7 +95,7 @@ export async function POST(req: NextRequest) {
     }
 
     fraudScore = Math.min(Math.round(fraudScore * 10) / 10, 100.0);
-    const recommendation = fraudScore < 25 ? "APPROVE" : fraudScore < 65 ? "REVIEW" : "REJECT";
+    const recommendation = fraudScore < 15 ? "APPROVE" : fraudScore < 60 ? "REVIEW" : "REJECT";
 
     return NextResponse.json({
       fraudScore,
